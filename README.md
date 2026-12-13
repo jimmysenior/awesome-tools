@@ -490,6 +490,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [OpenAlternative](https://openalternative.co/) — Directory of open-source and self-hostable alternatives to popular paid SaaS products. **Free.**
 - [Tooldex](https://tooldex.app/) — AI tools directory that compares free plans, pricing and usage limits, with dated checks linked to the official pricing pages. **Free · no account required to browse · tools listed keep their own limits and pricing.**
 - [AIHOT Free AI Quotas](https://aihot.news/free-tokens) — Tracks free quotas and time-limited offers from AI model providers, with eligibility, expiry and verification dates for each entry. **Free · no account needed to browse · Chinese-language interface; most offers are China-region · provider signup and eligibility rules still apply.**
+- [FreeAI Go](https://www.freeaigo.com/) — English and Chinese AI tool directory with side-by-side comparison, local favorites and shortlist export. **Free · no account needed to browse · listed providers have their own accounts and usage limits.**
 
 ## AI Models and Infrastructure
 
